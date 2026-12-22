@@ -4,6 +4,7 @@ import React, { useState } from "react";
 import Link from "next/link";
 import { ArrowRight, Mail, MapPin, Phone } from "lucide-react";
 import { useStore } from "@/context/StoreContext";
+import BrandLogo from "@/components/BrandLogo";
 
 export default function SiteFooter() {
   const { subscribeNewsletter } = useStore();
@@ -23,14 +24,9 @@ export default function SiteFooter() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-12 pb-16 border-b border-[#FAF8F3]/12">
           {/* Brand Column */}
           <div className="lg:col-span-4 space-y-5">
-            <div>
-              <p className="font-editorial text-[30px] tracking-[0.24em] text-[#FAF8F3] leading-none">
-                ELARA
-              </p>
-              <p className="text-[10px] tracking-[0.3em] uppercase text-[#B99A62] mt-2">
-                Fine Jewellery & Diamonds
-              </p>
-            </div>
+            <Link href="/" className="inline-block" aria-label="OSG Diamonds Home">
+              <BrandLogo variant="light" />
+            </Link>
             <p className="text-[13px] leading-relaxed text-[#FAF8F3]/70 max-w-sm">
               Timeless fine jewellery crafted with precision, restraint, and enduring respect for
               precious materials. Designed for collectors who value quiet permanence.

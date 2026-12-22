@@ -24,8 +24,12 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   title: {
-    default: "Maison Elara | Fine Jewellery & Diamonds",
-    template: "%s | Maison Elara",
+    default: "OSG Diamonds | Fine Jewellery & Diamonds",
+    template: "%s | OSG Diamonds",
+  },
+  icons: {
+    icon: "/images/osg-emblem.png",
+    apple: "/images/osg-emblem.png",
   },
   description:
     "Discover exquisite fine jewellery and precision-cut diamonds crafted in 18K & 22K gold and 950 platinum. Timeless silhouettes thoughtfully designed to celebrate extraordinary moments.",
@@ -38,12 +42,12 @@ export const metadata: Metadata = {
     "Maison Elara",
   ],
   openGraph: {
-    title: "Maison Elara | Fine Jewellery & Diamonds",
+    title: "OSG Diamonds | Fine Jewellery & Diamonds",
     description:
       "The Art of Timeless Beauty. Explore fine gold and diamond jewellery handcrafted with enduring elegance.",
     type: "website",
     locale: "en_IN",
-    siteName: "Maison Elara",
+    siteName: "OSG Diamonds",
   },
 };
 

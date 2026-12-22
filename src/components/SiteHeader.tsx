@@ -15,6 +15,7 @@ import {
 } from "lucide-react";
 import { useStore } from "@/context/StoreContext";
 import { COLLECTIONS } from "@/data/catalog";
+import BrandLogo from "@/components/BrandLogo";
 
 const ANNOUNCEMENTS = [
   "Complimentary insured delivery across India on orders above ₹25,000",
@@ -122,15 +123,10 @@ export default function SiteHeader() {
 
             <Link
               href="/"
-              className="flex flex-col items-start group"
-              aria-label="Maison Elara Home"
+              className="flex items-center group"
+              aria-label="OSG Diamonds Home"
             >
-              <span className="font-editorial text-[24px] md:text-[26px] tracking-[0.22em] font-medium text-[#222222] leading-none">
-                ELARA
-              </span>
-              <span className="text-[9px] tracking-[0.28em] uppercase text-[#77736D] mt-1 group-hover:text-[#B99A62] transition-colors">
-                Fine Jewellery
-              </span>
+              <BrandLogo variant="dark" />
             </Link>
           </div>
 
@@ -402,7 +398,7 @@ export default function SiteHeader() {
             >
               <div>
                 <div className="h-[72px] px-6 border-b border-[#E8E2D8] flex items-center justify-between">
-                  <span className="font-editorial text-[22px] tracking-[0.22em]">ELARA</span>
+                  <BrandLogo variant="dark" compact />
                   <button
                     aria-label="Close menu"
                     onClick={() => setMobileOpen(false)}
